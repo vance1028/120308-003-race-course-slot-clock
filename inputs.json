@@ -1,0 +1,114 @@
+{
+  "gates": [
+    {
+      "id": "a1",
+      "gate": "start",
+      "boot": "u1",
+      "seq": 8,
+      "time": [
+        8,
+        9
+      ],
+      "bib": "A"
+    },
+    {
+      "id": "a2",
+      "gate": "finish",
+      "boot": "m1",
+      "seq": 1,
+      "time": [
+        17,
+        18
+      ],
+      "bib": "A",
+      "tag": "R1"
+    },
+    {
+      "id": "a3",
+      "gate": "start",
+      "boot": "u2",
+      "seq": 8,
+      "time": [
+        10,
+        11
+      ],
+      "bib": "A",
+      "tag": "public"
+    }
+  ],
+  "map": [
+    {
+      "run": "race",
+      "shares": [
+        "top"
+      ]
+    },
+    {
+      "run": "learn",
+      "shares": []
+    }
+  ],
+  "sessions": [
+    {
+      "id": "R1",
+      "group": [
+        "A",
+        "B"
+      ],
+      "kind": "started",
+      "run": "race",
+      "at": 8
+    },
+    {
+      "id": "R2",
+      "group": [
+        "C"
+      ],
+      "kind": "held",
+      "run": "race",
+      "at": 19
+    }
+  ],
+  "clock": [
+    {
+      "gate": "start",
+      "boot": "u1",
+      "delta": [
+        -1,
+        2
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "s1",
+      "kind": "received",
+      "round": "R1",
+      "bib": "B"
+    }
+  ],
+  "middleProof": [
+    {
+      "id": "m2",
+      "round": "R1",
+      "bib": "A",
+      "tag": "missed",
+      "at": 14
+    }
+  ],
+  "publicAdmissions": [
+    {
+      "id": "o1",
+      "kind": "entered",
+      "run": "learn",
+      "at": 12
+    }
+  ],
+  "repeat": [
+    {
+      "bib": "A",
+      "round": "R1",
+      "kind": "asked"
+    }
+  ]
+}
