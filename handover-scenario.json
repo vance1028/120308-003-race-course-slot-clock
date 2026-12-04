@@ -1,0 +1,111 @@
+{
+  "contracts": {
+    "route": "mid-A",
+    "slot": [
+      20,
+      25
+    ],
+    "onlyOneRace": true,
+    "P1": {
+      "current": "missing-mid",
+      "mayRerun": true
+    },
+    "P2": {
+      "nextRaceConfirmed": true,
+      "mayDelay": true
+    },
+    "public": "branch-b"
+  },
+  "before": [
+    {
+      "at": 16,
+      "kind": "race-started",
+      "object": "P1",
+      "subject": "old-heat"
+    },
+    {
+      "at": 18,
+      "kind": "missing-reading-noticed",
+      "object": "P1",
+      "subject": "mid-A"
+    },
+    {
+      "at": 19,
+      "kind": "new-heat-arrived",
+      "object": "P2",
+      "subject": "mid-A"
+    },
+    {
+      "at": 19,
+      "kind": "independent-path-proven",
+      "object": "branch-b",
+      "subject": "public"
+    }
+  ],
+  "branches": [
+    [
+      {
+        "at": 20,
+        "kind": "rerun-accepted",
+        "object": "P1",
+        "subject": "mid-A"
+      },
+      {
+        "at": 20,
+        "kind": "delay-accepted",
+        "object": "P2",
+        "subject": "next-heat"
+      },
+      {
+        "at": 23,
+        "kind": "old-middle-reading-received",
+        "object": "P1",
+        "subject": "old-heat"
+      },
+      {
+        "at": 24,
+        "kind": "rerun-finished",
+        "object": "P1",
+        "subject": "new-heat"
+      },
+      {
+        "at": 25,
+        "kind": "branch-admitted",
+        "object": "public",
+        "subject": "branch-b"
+      }
+    ],
+    [
+      {
+        "at": 20,
+        "kind": "new-heat-in-use",
+        "object": "P2",
+        "subject": "mid-A"
+      },
+      {
+        "at": 20,
+        "kind": "old-run-review-kept",
+        "object": "P1",
+        "subject": "old-heat"
+      },
+      {
+        "at": 23,
+        "kind": "old-middle-reading-received",
+        "object": "P1",
+        "subject": "old-heat"
+      },
+      {
+        "at": 24,
+        "kind": "results-received",
+        "object": "P1",
+        "subject": "old-heat"
+      },
+      {
+        "at": 25,
+        "kind": "branch-admitted",
+        "object": "public",
+        "subject": "branch-b"
+      }
+    ]
+  ]
+}
